@@ -1,0 +1,227 @@
+
+
+/* bootstrap-custom.css - Personnalisation Bootstrap pour HECHAM */
+
+:root {
+    --primary-color: #0aa6b4;
+    --primary-dark: #006b7c;
+    --secondary-color: #194b6d;
+    --light-blue: #eaf6f7;
+    --light-bg: #f8fbfc;
+}
+
+/* Boutons personnalisés */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 8px 24px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(10, 166, 180, 0.3);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Cartes Bootstrap améliorées */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Navbar améliorée */
+.navbar {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.05);
+}
+
+/* Formulaires */
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(10, 166, 180, 0.25);
+}
+
+/* Badges */
+.badge-primary {
+    background-color: var(--primary-color);
+}
+
+/* Alertes */
+.alert-primary {
+    background-color: rgba(10, 166, 180, 0.1);
+    border-color: rgba(10, 166, 180, 0.2);
+    color: var(--primary-dark);
+}
+
+/* Pagination */
+.page-item.active .page-link {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.page-link {
+    color: var(--primary-color);
+}
+
+/* Tooltips */
+.tooltip-inner {
+    background-color: var(--primary-dark);
+}
+
+.bs-tooltip-top .tooltip-arrow::before {
+    border-top-color: var(--primary-dark);
+}
+
+/* Progress bars */
+.progress {
+    height: 10px;
+    border-radius: 5px;
+}
+
+.progress-bar {
+    background-color: var(--primary-color);
+}
+
+/* Modals */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-header {
+    background-color: var(--light-blue);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: var(--light-blue);
+    color: var(--primary-dark);
+}
+
+.accordion-button:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+/* Carousel */
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(10, 166, 180, 0.5);
+}
+
+.carousel-indicators button.active {
+    background-color: var(--primary-color);
+}
+
+/* Tables */
+.table-hover tbody tr:hover {
+    background-color: var(--light-blue);
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+    
+    .navbar-collapse {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        margin-top: 10px;
+    }
+}
+
+/* Animations Bootstrap améliorées */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Spinners */
+.spinner-border.text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* Toasts */
+.toast {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Dropdowns */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: var(--light-blue);
+    color: var(--primary-dark);
+}
+
+/* List groups */
+.list-group-item.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Breadcrumb */
+.breadcrumb-item.active {
+    color: var(--primary-dark);
+}
+
+/* Close button */
+.btn-close:focus {
+    box-shadow: 0 0 0 0.25rem rgba(10, 166, 180, 0.25);
+}
+
+
